@@ -221,7 +221,7 @@ recipient scan:
 
 ownership proof (ZK, small):
   prove knowledge of sk such that CSIDH.derive(pk_stealth, sk) is valid
-  ~500 constraints — hemera-based, cheap
+  ~980 constraints — hemera-based, cheap (0.3's ~500 × 1,440/736)
 ```
 
 ## block proof
@@ -263,11 +263,11 @@ CONSTRAINTS (per transaction in batch):
   zheng_acc check:         ~300   accumulator verify
   N_live non-membership:   ~200   Brakedown opening
   nullifier derivation:    ~980   hemera H_nullifier (0.3's ~500 × 1,440/736)
-  genies ownership:        ~500   stealth key proof
+  genies ownership:        ~980   stealth key proof (hemera-based, scaled as above)
   range (64-bit values):   ~128   bit decomposition
   KG_state Δ binding:      ~400   aggregate correctness
 
-per-transaction subtotal:  ~4,148 constraints   (hemera 0.4; ~2,964 on hemera 0.3, ~3,250 before homomorphism)
+per-transaction subtotal:  ~4,628 constraints   (hemera 0.4; ~2,964 on hemera 0.3, ~3,250 before homomorphism)
 conservation:              0 constraints        (ring arithmetic, not ZK)
 proof generation:          sub-second
 proof size:                ~2 KiB
