@@ -186,7 +186,7 @@ fn check_against_model(s: &BbgState, m: &Model) {
 // ── identities and the record ────────────────────────────────────────────────
 
 /// The tags of chain-economy §3.1 byte for byte, and the identities as hemera
-/// over the tagged preimage (hash-agnostic: hemera 0.3 here, 0.4 in the chain).
+/// over the tagged preimage (hash-agnostic: they hold for whichever hemera bbg links, 0.4 now).
 #[test]
 fn identities_are_the_tagged_hemera_preimages_of_chain_economy() {
     let hex = |b: &[u8]| b.iter().map(|x| format!("{x:02x}")).collect::<String>();

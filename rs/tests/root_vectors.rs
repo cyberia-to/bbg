@@ -15,8 +15,8 @@
 //! recomputed here by an independent reference of specs/state.md — records
 //! laid out in the spec's field order, the trie built recursively from
 //! `node(S)`, the flat tables serialized by hand, the 14 leaves folded with
-//! hemera's permutation directly — so the vectors follow hemera (0.3 now,
-//! 0.4 next) without re-pinning, and a derivation change still fails them.
+//! hemera's permutation directly — so the vectors follow whichever hemera bbg
+//! links (0.4 now) without re-pinning, and a derivation change still fails them.
 //! v2 roots are also checked against from-scratch rebuilds after random
 //! batches, pruning and replay — the property the incremental path exists to
 //! preserve.
