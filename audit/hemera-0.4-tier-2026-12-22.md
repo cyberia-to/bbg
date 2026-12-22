@@ -58,6 +58,9 @@ The tier wrapper is `~/cyber/soft3/.worktrees/tier-0.4/`. bbg resolves its sibli
 - The pages state constraints on hemera 0.4's own count: ~1,440 per permutation (960 for the 240 x⁷ S-boxes, ~480 for the linear layers), from hemera `specs/README.md` and `docs/explanation/parameters.md`.
 - Recomputed on that count:
   - per cyberlink: ~208,900, a ratio of ~65x against polynomial state (`docs/explanation/why-polynomial-state.md`);
-  - the private transaction circuit: ~4,148 (`specs/privacy.md`).
+  - the private transaction circuit: ~4,628 (`specs/privacy.md`);
+  - the 20-sample DAS verify: ~922K, ~307x over the algebraic ~3K (`specs/data-availability.md`);
+  - a historical query: ~138K (`specs/temporal.md`);
+  - the NMT walk: ~184K (`roadmap/verifiable-query.md`).
 
 Logs: `/tmp/bbg-rs-test.log`, `/tmp/bbg-rs-allf.log`, `/tmp/bbg-cli-check.log`, `/tmp/bbg-cli-test.log`.
