@@ -31,7 +31,7 @@ with one polynomial, axons_out and axons_in are evaluation dimensions of the sam
 
 this is stronger than a consistency proof. a LogUp argument proves agreement under computational assumptions. a single polynomial commitment makes disagreement algebraically impossible within the Lens binding guarantee.
 
-## 33x fewer constraints per cyberlink
+## 65x fewer constraints per cyberlink
 
 a cyberlink (neuron links file P to file Q) touches 4-5 indexes: particles (energy update for P and Q), axons_out (insert under P), axons_in (insert under Q), neurons (focus deduction).
 
@@ -39,12 +39,14 @@ with hash trees at 4 billion entries per index:
 
 ```
 tree depth:                32
-hemera hash per level:     736 constraints
-per path:                  32 × 736 = 23,552 constraints
-per cyberlink:             4.5 paths × 23,552 = ~106,000 constraints
+hemera hash per level:     ~1,440 constraints (hemera 0.4)
+per path:                  32 × 1,440 = 46,080 constraints
+per cyberlink:             4.5 paths × 46,080 = ~207,400 constraints
 LogUp cross-index:         ~1,500 constraints
-total:                     ~107,500 constraints
+total:                     ~208,900 constraints
 ```
+
+the per-permutation count is hemera's own accounting for hemera 0.4 (60 rounds, 240 x⁷ S-boxes: 960 constraints for the S-boxes, ~480 for the linear layers), from hemera `specs/README.md` and `docs/explanation/parameters.md`. on hemera 0.3 (24 rounds, ~736 per permutation) the same total was ~107,500 and the ratio 33x.
 
 with polynomial state:
 
@@ -55,9 +57,9 @@ LogUp:                     0 (structural consistency)
 total:                     ~3,200 constraints
 ```
 
-ratio: 107,500 / 3,200 = 33x.
+ratio: 208,900 / 3,200 = ~65x.
 
-at 1000 cyberlinks per block: ~108M constraints become ~7.5M. the difference is the cost of maintaining independent hash trees versus updating evaluation points in one polynomial.
+at 1000 cyberlinks per block: ~209M constraints become ~3.2M. the difference is the cost of maintaining independent hash trees versus updating evaluation points in one polynomial.
 
 ## 5 TB of internal nodes vanish
 

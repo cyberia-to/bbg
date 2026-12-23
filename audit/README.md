@@ -35,3 +35,7 @@ The storage contract lives in [specs/storage.md](../specs/storage.md).
   economy's bbg side (soft3 chain-economy §3): card record author, valence,
   since; reserved stake and focus keys; the axon index and epoch snapshot;
   every non-empty root moves.
+- [hemera 0.4 tier, 2026-12-22](hemera-0.4-tier-2026-12-22.md) — rs/ and
+  cli/ green `--locked` on hemera 0.4 with lens 0.2.0, nox 0.3.0 and
+  zheng 0.4.0 (140 / 220 all-features / 17 tests), the sibling revisions,
+  and the width-16 permutation under `root.rs`.

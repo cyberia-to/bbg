@@ -23,7 +23,7 @@ NMT completeness:         walk tree, check sorting invariant    O(log n) hemera 
 polynomial completeness:  Lens opening, check binding            O(1) field operations
 ```
 
-the polynomial approach is 33× cheaper per [[cyberlinks|cyberlink]] and eliminates cross-index consistency proofs entirely. see [[indexes]] for the polynomial evaluation dimensions.
+the polynomial approach is ~65× cheaper (hemera 0.4) per [[cyberlinks|cyberlink]] and eliminates cross-index consistency proofs entirely. see [[indexes]] for the polynomial evaluation dimensions.
 
 ## the surviving role (cold storage)
 

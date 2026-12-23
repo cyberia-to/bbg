@@ -46,7 +46,7 @@ FINALIZATION (1 root)
 ## key numbers
 
 ```
-hash output:          32 bytes (hemera, 24 rounds, ~736 constraints/perm)
+hash output:          32 bytes (hemera 0.4, 60 rounds = 6 + 48 + 6, ~1,440 constraints/perm, hemera specs/README.md)
 proof size:           — (set by soft3 projects/proof-system-repair)
 verification:         —
 private transfer:     ~40,000 constraints, sub-second proving
@@ -73,7 +73,7 @@ light client join:    one zheng verification + namespace sync
 | document | question |
 |----------|----------|
 | [[architecture-overview]] | one polynomial, one root — the full architecture at a glance |
-| [[why-polynomial-state]] | why polynomial > hash trees: 33x fewer constraints, 5 TB eliminated |
+| [[why-polynomial-state]] | why polynomial > hash trees: 65x fewer constraints, 5 TB eliminated |
 | [[polynomial-privacy]] | the privacy boundary: commitment and nullifier polynomials |
 | [[why-signal-first]] | state is derived from signals: fold(genesis, signals[0..h]) |
 | [[docs/explanation/nmt]] | NMT's surviving role: cold storage optimization, not authentication |

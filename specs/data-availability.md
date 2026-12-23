@@ -98,7 +98,7 @@ per-sample proof:       NMT auth path            Lens opening
 20-sample verification:
   bandwidth:            ~25 KiB                  —
   hemera calls:         640                      —
-  constraints:          ~471K                    —
+  constraints:          ~922K (640 × ~1,440)     —
 
 fraud proof (k=64):
   size:                 ~80 KiB                  ~30 KiB
@@ -109,7 +109,7 @@ namespace completeness:
   proof size:           O(range × log n)         O(range)
   verification:         O(range × log n) hemera  O(range) field ops
 
-improvement: 17× bandwidth, 157× verification constraints
+improvement: 17× bandwidth, ~307× verification constraints (hemera 0.4, ~1,440 per permutation)
 ```
 
 ## fraud proofs for bad encoding

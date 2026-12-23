@@ -129,7 +129,7 @@ verify: one zheng verification
 operation          constraint cost    proof contribution
 ────────────────────────────────────────────────────────
 polynomial open    ~3K constraints    1 Lens opening per polynomial
-NMT walk           ~94K constraints   O(log n) hemera hashes
+NMT walk           ~184K constraints  O(log n) hemera hashes
   (→ ~3K with algebraic NMT)
 LogUp lookup       ~500 constraints   per-lookup
 range check        ~64 constraints    per-comparison

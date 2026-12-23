@@ -57,7 +57,7 @@ cost comparison:
 
   NMT time.root (previous):
     "state at time t" = walk NMT for namespace + open BBG_root snapshot
-    ~96 hemera permutations = ~70K constraints per historical query
+    ~96 hemera permutations = ~138K constraints (hemera 0.4) per historical query
 
   polynomial time dimension:
     "state at time t" = Lens.open(BBG_root, (index, key, t))
